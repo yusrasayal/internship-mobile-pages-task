@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Accessory Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+<style>
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff;
+            color: #333;
+        }
+
+        /* --- Top Section Container --- */
+        .top-section {
+            background-color: #ffffff;
+            padding: 15px 16px 5px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        /* --- Mobile Header --- */
+        .mobile-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 56px;
+        }
+
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        /* New styles for the accessory page header */
+        .back-arrow {
+            font-size: 24px;
+            color: #555;
+            cursor: pointer;
+        }
+
+        .accessory-title {
+            font-weight: 700;
+            font-size: 20px;
+            color: #333;
+        }
+        
+        /* --- Right-side Icons --- */
+        .cart-icon,
+        .user-icon {
+            font-size: 24px;
+            color: #000;
+            -webkit-text-stroke-width: 1px;
+            -webkit-text-stroke-color: black;
+            color: transparent;
+            cursor: pointer;
+        }
+
+        /* --- Search Bar --- */
+        .search-bar {
+            display: flex;
+            align-items: center;
+            background-color: #F5F5F5;
+            border-radius: 10px;
+            padding: 10px 15px;
+            margin: 10px 16px;
+        }
+
+        .search-bar i {
+            font-size: 16px;
+            color: #8B96A5;
+            margin-right: 8px;
+        }
+
+        .search-bar input {
+            flex-grow: 1;
+            border: none;
+            outline: none;
+            background: transparent;
+            font-size: 16px;
+        }
+        
+        /* ===== Responsive Mobile Layout ===== */
+        @media (min-width: 600px) {
+            body {
+                max-width: 420px;
+                margin: 0 auto;
+                background: #f5f5f5;
+            }
+            .top-section {
+                border-radius: 0 0 6px 6px;
+            }
+        }
+</style>
+</head>
+<body>
+    <div class="top-section">
+        <header class="mobile-header">
+           <div class="nav-left">
+    <a href="index.html">
+        <i class="fas fa-arrow-left back-arrow"></i>
+    </a>
+    <h1 class="accessory-title">Mobile Accessory</h1>
+</div>
+            <div class="nav-right">
+              <a href="mobilecart.html" style="color: inherit; text-decoration: none;">
+                <i class="fas fa-shopping-cart cart-icon"></i>
+</a>
+                <i class="fas fa-user user-icon"></i>
+            </div>
+        </header>
+        <div class="search-bar">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Search">
+        </div>
+<!-- Categories -->
+<div class="categories">
+  <button>Tablets</button>
+  <button>Phones</button>
+  <button>iPad</button>
+  <button>iPod</button>
+  <button>Jackets</button>
+</div>
+
+<!-- Actions -->
+<div class="actions">
+  <div class="sort">
+    Sort: Newest
+    <i class="material-icons">sort</i>
+  </div>
+  <div class="filter">
+    Filter (3)
+    <i class="material-icons">filter_alt</i>
+  </div>
+  <!-- Views -->
+<div class="views">
+  
+  <img src="assets/button.png" alt="button">
+</div>
+</div>
+
+<!-- Tags -->
+<div class="tags">
+  <div class="tag">Huawei <i class="material-icons">close</i></div>
+  <div class="tag">Apple <i class="material-icons">close</i></div>
+  <div class="tag">64GB <i class="material-icons">close</i></div>
+</div>
+
+<style>
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+/* Categories */
+.categories {
+  display: flex;
+  gap: 10px;
+  padding: 8px 0;
+  overflow-x: hidden; 
+  max-width: 100%;
+}
+.categories button {
+  background: #f0f0f0;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 14px;
+  color: #0D6EFD; 
+  font-weight: 500;
+  flex: 0 0 auto;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 12px 0;
+  gap: 8px;
+}
+.sort, .filter {
+  border: 1.5px solid #999;   
+  border-radius: 6px;
+  padding: 6px 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  background: #fff;
+  min-width: 135px;
+  height: 32px;
+  justify-content: space-between;
+  color: #222;              
+  font-weight: 400;         
+}
+.sort i, .filter i {
+  font-size: 18px;
+  color: grey; 
+}
+/* Tags */
+.tags {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.tag {
+  background: #fff;
+  border: 1px solid #0D6EFD;
+  border-radius: 6px;
+  padding: 6px 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+.tag i {
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: auto;
+}
+</style>
+ <div class="product-list-container">
+            <div class="product-card">
+                <img src="assets/item-1.png" alt="item1">
+                <div class="product-details">
+                    <h3>Regular Fit Resort Shirt</h3>
+                     <p class="price">$57.70</p>
+                    <div class="rating-info">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating">7.5</span>
+                        <span class="orders">154 orders</span>
+                    </div>
+                    <p class="shipping">Free Shipping</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="assets/item-2.png" alt="item2">
+                <div class="product-details">
+                    <h3>Regular Fit Resort Shirt</h3>
+                    <p class="price">$57.70</p>
+                    <div class="rating-info">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating">7.5</span>
+                        <span class="orders">154 orders</span>
+                    </div>     
+                    <p class="shipping">Free Shipping</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="assets/item-3.png" alt="item3">
+                <div class="product-details">
+                    <h3>Regular Fit Resort Shirt</h3>
+                    <p class="price">$57.70</p>
+                    <div class="rating-info">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating">7.5</span>
+                        <span class="orders">154 orders</span>
+                    </div>
+                    <p class="shipping">Free Shipping</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="assets/item-4.png" alt="item4">
+                <div class="product-details">
+                    <h3>Regular Fit Resort Shirt</h3>
+                    <p class="price">$57.70</p>
+                    <div class="rating-info">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating">7.5</span>
+                        <span class="orders">154 orders</span>
+                    </div>   
+                    <p class="shipping">Free Shipping</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="assets/item-5.png" alt="item5">
+                <div class="product-details">
+                    <h3>Regular Fit Resort Shirt</h3>
+                    <p class="price">$57.70</p>
+                     <div class="rating-info">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating">7.5</span>
+                        <span class="orders">154 orders</span>
+                    </div>
+                    <p class="shipping">Free Shipping</p>
+                </div>
+            </div>
+        </div>
+<style>
+    /* Product list */
+.product-list-container {
+    padding-bottom: 20px;
+}
+
+.product-card {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    padding: 10px;
+    gap: 12px;
+}
+
+.product-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+
+.product-details {
+    flex: 1;
+    text-align: left;
+}
+
+.product-details h3 {
+    font-size: 14px;
+    margin: 0 0 6px;
+    font-weight: 600;
+}
+
+.price {
+    font-weight: bold;
+    color: black;
+    margin-bottom: 4px;
+}
+.rating-info .rating {
+    font-weight: bold;
+    color: gold;
+}
+
+
+.stars {
+    letter-spacing: 2px;
+}
+
+.shipping {
+    font-size: 12px;
+    color: green;
+}
+
+</style>
+<script>
+document.querySelectorAll('.stars').forEach(el => {
+    const stars = el.textContent.trim();
+    let styledStars = '';
+
+    for (let i = 0; i < stars.length; i++) {
+        if (i < 4) {
+            styledStars += '<span style="color: gold;">★</span>';
+        } else {
+            styledStars += '<span style="color: #ccc;">★</span>';
+        }
+    }
+
+    el.innerHTML = styledStars;
+});
+
+
+document.querySelectorAll('.rating').forEach(el => {
+    el.style.color = 'gold';
+    el.style.fontWeight = 'bold';
+});
+
+document.querySelectorAll('.price').forEach(el => {
+    el.style.color = 'black';
+    el.style.fontWeight = 'bold';
+});
+</script>
+<div class="suggested-section">
+  <h2>You may also like</h2>
+  <div class="suggested-products">
+    <div class="suggested-card">
+      <img src="assets/product-bag.png" alt="product-bag">
+      <p class="price">$10.30</p>
+      <div class="text-area">
+        <p class="product-title">Solid Backpack blue jeans large size</p>
+      </div>
+    </div>
+
+    <div class="suggested-card">
+      <img src="assets/item-5.png" alt="watch">
+      <p class="price">$10.30</p>
+      <div class="text-area">
+        <p class="product-title">T-shirts with multiple colors, for men</p>
+      </div>
+    </div>
+
+    <div class="suggested-card">
+      <img src="assets/product-image.png" alt="product-image">
+>
+      <p class="price">$10.30</p> 
+      <div class="text-area">
+        <p class="product-title">T-shirts with multiple colors, for men</p>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+ .suggested-section {
+  padding: 20px;
+  background-color: #f9fbfc;
+  max-width: 420px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.suggested-section h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.suggested-products {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 10px;
+}
+
+/* Hide scrollbar */
+.suggested-products::-webkit-scrollbar {
+  display: none;
+}
+
+.suggested-products {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.suggested-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  width: 140px;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  scroll-snap-align: start;
+}
+
+/* Image always fully visible */
+.suggested-card img {
+  width: 100%;
+  height: 110px;
+  object-fit: contain;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+.shifted-image {
+  object-fit: contain;
+  object-position: right center;
+}
+
+.card-text {
+  height: 45px; 
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 14px;
+  color: #000;
+  margin-bottom: 4px;
+}
+
+.product-title {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.3;
+}
+
+</style>
+</body>
+</html>
